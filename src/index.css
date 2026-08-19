@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+    height: 100%;
+}
+
+body {
+    @apply bg-white text-black font-sans;
+}
+
+/* Mobile-friendly defaults */
+.container-mobile {
+    max-width: 430px;
+    margin: 0 auto;
+}
+
+/* small helpers for neon/cinematic visuals */
+.neon-glow {
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.6), 0 0 20px rgba(14, 165, 164, 0.5);
+}
+
+.cinematic-fade {
+    transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+/* ensure buttons are large enough for touch */
+.touch-friendly {
+    min-height: 48px;
+}
+
+/* celebration styles */
+.celebration-balloon {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+    transform-origin: center bottom;
+}
+
+@keyframes disco-rotate {
+    0% {
+        filter: hue-rotate(0deg);
+    }
+
+    50% {
+        filter: hue-rotate(90deg);
+    }
+
+    100% {
+        filter: hue-rotate(0deg);
+    }
+}
+
+#disco {
+    animation: disco-rotate 2s linear infinite;
+}
